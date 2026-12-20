@@ -1,0 +1,16 @@
+{
+  "name": "transactional-outbox-nodejs",
+  "version": "1.0.0",
+  "description": "Transactional outbox example using Node.js, PostgreSQL, and KafkaJS",
+  "main": "src/server.js",
+  "scripts": {
+    "start:api": "node src/server.js",
+    "start:worker": "node src/workers/outbox.worker.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "kafkajs": "^2.2.4",
+    "pg": "^8.13.1"
+  }
+}
